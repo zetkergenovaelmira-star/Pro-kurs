@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRO ЖИ ПЕДАГОГ КУРСЫ | Эльмира</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(126,87,255,.22), transparent 35%),
+        radial-gradient(circle at top right, rgba(255,188,87,.24), transparent 32%),
+        linear-gradient(135deg, #fbf7f1 0%, #eef3ff 55%, #f8efff 100%);
+      color: #1f2433;
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    .wrap { width: 92%; max-width: 1120px; margin: auto; }
+    .nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 22px 0;
+    }
+    .logo { font-weight: 900; letter-spacing: .5px; color: #3b2a78; }
+    .nav a {
+      text-decoration: none; font-weight: 700; font-size: 14px;
+      background: #fff; padding: 10px 16px; border-radius: 999px;
+      box-shadow: 0 10px 30px rgba(30,30,70,.08);
+    }
+    .hero {
+      min-height: 78vh;
+      display: grid; grid-template-columns: 1.05fr .95fr; gap: 34px;
+      align-items: center; padding: 40px 0 70px;
+    }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,.78); backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,.9);
+      padding: 10px 16px; border-radius: 999px; font-size: 14px;
+      box-shadow: 0 14px 40px rgba(38,33,89,.08);
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(38px, 6vw, 72px);
+      line-height: .98;
+      color: #1b1942;
+      margin-bottom: 22px;
+      letter-spacing: -2px;
+    }
+    .gradient {
+      background: linear-gradient(90deg, #6b3df4, #e07a3f);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .lead {
+      font-size: 20px; max-width: 640px; color: #44485a; margin-bottom: 28px;
+    }
+    .actions { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+    .btn {
+      display: inline-block; text-decoration: none; border: none;
+      padding: 16px 24px; border-radius: 18px; font-weight: 900; font-size: 17px;
+      cursor: pointer;
+    }
+    .btn-primary {
+      color: white; background: linear-gradient(135deg, #6b3df4, #8f5bff);
+      box-shadow: 0 16px 34px rgba(107,61,244,.32);
+    }
+    .btn-light {
+      background: rgba(255,255,255,.85); color: #332b68;
+      box-shadow: 0 16px 34px rgba(35,31,82,.09);
+    }
+    .hero-card {
+      position: relative; overflow: hidden;
+      background: rgba(255,255,255,.75);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255,255,255,.95);
+      border-radius: 34px;
+      padding: 30px;
+      box-shadow: 0 28px 80px rgba(40,33,89,.14);
+    }
+    .pricebox {
+      background: linear-gradient(135deg, #1e1947, #5b3dd6);
+      color: white;
+      padding: 26px; border-radius: 28px; margin-bottom: 18px;
+    }
+    .old { opacity: .72; text-decoration: line-through; }
+    .price { font-size: 44px; font-weight: 950; margin: 4px 0; }
+    .mini-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
+    .mini {
+      background: rgba(255,255,255,.74);
+      padding: 16px; border-radius: 20px; font-weight: 800;
+      border: 1px solid rgba(255,255,255,.95);
+    }
+    section {
+      background: rgba(255,255,255,.78);
+      border: 1px solid rgba(255,255,255,.92);
+      border-radius: 34px;
+      padding: 42px;
+      margin: 24px 0;
+      box-shadow: 0 18px 55px rgba(40,33,89,.09);
+      backdrop-filter: blur(12px);
+    }
+    h2 {
+      font-size: clamp(28px, 4vw, 42px);
+      color: #1b1942;
+      margin-bottom: 14px;
+      letter-spacing: -1px;
+    }
+    .section-sub { color: #555a6d; font-size: 18px; margin-bottom: 26px; max-width: 760px; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card {
+      background: #fff;
+      padding: 22px;
+      border-radius: 24px;
+      box-shadow: 0 12px 32px rgba(40,33,89,.07);
+      border: 1px solid #f0edff;
+    }
+    .icon {
+      width: 46px; height: 46px; border-radius: 16px; display: grid; place-items: center;
+      background: #f1ecff; margin-bottom: 13px; font-size: 23px;
+    }
+    .program { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .lesson {
+      display: flex; gap: 12px; align-items: flex-start;
+      background: #fff; padding: 16px; border-radius: 18px;
+      border: 1px solid #f1edff;
+    }
+    .num {
+      flex: 0 0 34px; height: 34px; border-radius: 12px; display: grid; place-items: center;
+      background: #6b3df4; color: white; font-weight: 900;
+    }
+    .bonus {
+      background: linear-gradient(135deg, #fff7e5, #fff);
+      border: 1px solid #ffe4a7;
+    }
+    .testimonials { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .quote { font-style: italic; color: #4c5162; }
+    .cta {
+      text-align: center;
+      background: linear-gradient(135deg, #201847, #6b3df4);
+      color: white;
+    }
+    .cta h2 { color: white; }
+    .cta .section-sub { color: rgba(255,255,255,.82); margin-left: auto; margin-right: auto; }
+    .whatsapp {
+      position: fixed; right: 18px; bottom: 18px; z-index: 50;
+      background: #25D366; color: white; width: 58px; height: 58px;
+      border-radius: 999px; display: grid; place-items: center;
+      text-decoration: none; font-size: 28px;
+      box-shadow: 0 14px 35px rgba(37,211,102,.42);
+    }
+    footer { text-align: center; color: #62687a; padding: 34px 0 54px; }
+    @media (max-width: 850px) {
+      .hero { grid-template-columns: 1fr; min-height: auto; padding-top: 20px; }
+      .cards, .testimonials, .program { grid-template-columns: 1fr; }
+      section { padding: 28px; border-radius: 26px; }
+      .mini-grid { grid-template-columns: 1fr; }
+      .nav a { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="whatsapp" href="https://wa.me/77003008211" target="_blank" aria-label="WhatsApp">💬</a>
+
+  <div class="wrap">
+    <div class="nav">
+      <div class="logo">Эльмира · ЖИ педагог</div>
+      <a href="#signup">Курсқа жазылу</a>
+    </div>
+
+    <header class="hero">
+      <div>
+        <div class="pill">✨ Мұғалімдерге арналған практикалық курс</div>
+        <h1><span class="gradient">PRO ЖИ</span><br>ПЕДАГОГ КУРСЫ</h1>
+        <p class="lead">
+          Сабақ жоспары, тапсырма, баннер, комикс, аудио, аватар, видео және 3D материалдарды
+          ЖИ арқылы тез әрі сапалы жасауды үйреніңіз.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/77003008211" target="_blank">WhatsApp арқылы жазылу</a>
+          <a class="btn btn-light" href="#program">Бағдарламаны көру</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="pricebox">
+          <div>Курс бағасы</div>
+          <div class="price">4990 ₸</div>
+          <div>Қолжетімді, түсінікті, практикаға бағытталған</div>
+        </div>
+        <div class="mini-grid">
+          <div class="mini">📚 Дайын шаблондар</div>
+          <div class="mini">🎬 Видео жасау</div>
+          <div class="mini">🤖 ЖИ құралдары</div>
+          <div class="mini">📱 Телефонмен жасауға болады</div>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Бұл курс сізге керек, егер...</h2>
+      <p class="section-sub">Сабаққа дайындалуға көп уақыт кетсе, көрнекілік жасауда қиналсаңыз немесе ЖИ-ді нақты жұмыста қолдануды үйренгіңіз келсе.</p>
+      <div class="cards">
+        <div class="card"><div class="icon">⏱️</div><b>Уақыт үнемдейсіз</b><br>Сабақ жоспары мен тапсырманы жылдам дайындайсыз.</div>
+        <div class="card"><div class="icon">🎨</div><b>Визуал күшейеді</b><br>Баннер, шақыру, кітапша, посттарды әдемі жасайсыз.</div>
+        <div class="card"><div class="icon">🚀</div><b>Заманауи педагог боласыз</b><br>Оқушыға қызықты форматта материал ұсынасыз.</div>
+      </div>
+    </section>
+
+    <section id="program">
+      <h2>Курстан үйреніп шығасыз</h2>
+      <p class="section-sub">Барлығы қарапайым тілмен, нақты қадамдармен түсіндіріледі.</p>
+      <div class="program">
+        <div class="lesson"><div class="num">1</div><div>Платформаны тегін қолдану жолдары</div></div>
+        <div class="lesson"><div class="num">2</div><div>Сабақ жоспары мен тапсырмаларды ЖИ арқылы жасау</div></div>
+        <div class="lesson"><div class="num">3</div><div>Апталыққа, семинарға баннер және шақыру жасау</div></div>
+        <div class="lesson"><div class="num">4</div><div>Комикс кітапша жасап, Canva-да кітапша етіп салу</div></div>
+        <div class="lesson"><div class="num">5</div><div>ЖИ арқылы авторлық фото жасау</div></div>
+        <div class="lesson"><div class="num">6</div><div>Мәтінді аудиоға айналдырудың 2 жолы</div></div>
+        <div class="lesson"><div class="num">7</div><div>Аватар сөйлету және видеоға қолдану</div></div>
+        <div class="lesson"><div class="num">8</div><div>Онлайн тақтамен оқушыларға тапсырма орындату</div></div>
+        <div class="lesson"><div class="num">9</div><div>Визуалды 3D кітапша жасау</div></div>
+        <div class="lesson"><div class="num">10</div><div>ЖИ арқылы авторлық ән және бейнебаян жасау</div></div>
+        <div class="lesson"><div class="num">11</div><div>AR суреттен QR арқылы видео ашу</div></div>
+        <div class="lesson"><div class="num">12</div><div>3D элементтерді іздеу және жүктеу</div></div>
+      </div>
+    </section>
+
+    <section class="bonus">
+      <h2>Бонустар</h2>
+      <div class="cards">
+        <div class="card"><div class="icon">🎁</div><b>Дайын промпттар</b><br>Сабақ, пост, видео, тапсырмаға арналған мәтіндер.</div>
+        <div class="card"><div class="icon">🧩</div><b>Шаблон идеялар</b><br>Ашық сабақ, апталық, семинарға қолдануға болады.</div>
+        <div class="card"><div class="icon">📌</div><b>Қадамдық нұсқаулық</b><br>Жаңадан бастаған адамға да түсінікті.</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Қатысушылар не алады?</h2>
+      <div class="testimonials">
+        <div class="card"><p class="quote">“Сабаққа дайындалу уақытым қысқарады.”</p><br><b>Мұғалімдер үшін</b></div>
+        <div class="card"><p class="quote">“Көрнекілік пен тапсырманы өзім жасай аламын.”</p><br><b>Практикалық нәтиже</b></div>
+        <div class="card"><p class="quote">“ЖИ құралдарын қорықпай қолданамын.”</p><br><b>Нөлден бастап</b></div>
+      </div>
+    </section>
+
+    <section class="cta" id="signup">
+      <h2>Курсқа жазылыңыз</h2>
+      <p class="section-sub">
+        PRO ЖИ ПЕДАГОГ КУРСЫ — мұғалімнің жұмысын жеңілдететін, заманауи дағды беретін практикалық курс.
+      </p>
+      <p style="font-size: 24px; font-weight: 900; margin-bottom: 18px;">Бағасы: 4990 ₸</p>
+      <a class="btn btn-primary" style="background:white;color:#4c32c7;" href="https://wa.me/77003008211" target="_blank">87003008211 нөміріне жазылу</a>
+    </section>
+
+    <footer>
+      © 2026 PRO ЖИ ПЕДАГОГ КУРСЫ · Курс авторы: Эльмира
+    </footer>
+  </div>
+</body>
+</html>
